@@ -1,0 +1,741 @@
+body{
+    background: hsl(180, 3%, 94%);
+}
+
+.header{
+
+    width: 100%;
+    height: 40%;
+    background: rgb(235, 183, 148);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo img{
+    
+
+    height: 85px;
+    object-fit: cover;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-info{
+    color: #721c24;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 20px;
+    width: 100%;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.navbar ul li a{
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover{
+    color: #4285F4;
+    
+}
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    
+    color: white;
+    max-width: 500px;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+}
+
+.btn{
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.order-btn{
+    background: orange;
+    color: rgb(12, 0, 0);
+}
+
+.learn-btn{
+    background: white;
+    color: black;
+}
+
+.order-btn:hover{
+    background: #f7ecd6;
+}
+
+.learn-btn:hover{
+    background: orange;
+}
+.footer p{
+    font-size: 0.95rem;
+    color:antiquewhite
+}
+    
+@media (max-width: 768px){
+
+    .header{
+        flex-direction: row;
+        gap: 15px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo h1{
+        font-size: 28px;
+    }
+
+    .logo img{
+        height: 70px;
+    }
+
+    .hero-content h1{
+        font-size: 40px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+    .hero-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+/* Hero */
+.shop-hero{
+    margin:30px auto;
+    width:95%;
+    height:350px;
+    background:url("images/pastries.jpg") center/cover;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.overlay h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.overlay p{
+    font-size:20px;
+}
+
+/* Products */
+.products{
+    width:95%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:40px 0;
+}
+
+.product-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    margin:15px 0;
+}
+
+.product-card p{
+    padding:0 15px;
+    color:#666;
+}
+
+.product-card span{
+    display:block;
+    font-size:20px;
+    font-weight:bold;
+    color:#8b1e1e;
+    margin:15px 0;
+}
+
+.product-card button{
+    background:#ffb000;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    margin-bottom:20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.product-card button:hover{
+    background:#e89d00;
+}
+
+/* Footer */
+.footer{
+    background:#ddb08d;
+    text-align:center;
+    padding:30px;
+    margin-top:30px;
+}
+
+.footer h3{
+    margin-bottom:10px;
+}
+
+/* Hero */
+
+.menu-hero{
+    margin:30px auto;
+    width:95%;
+    height:350px;
+    background:url("images/pastries.jpg") center/cover;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.menu-overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.menu-overlay h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.menu-overlay p{
+    font-size:20px;
+}
+.menu-hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.menu-hero p{
+    font-size:1.2rem;
+}
+
+/* Menu Section */
+.menu-section{
+    width:90%;
+    margin:60px auto;
+}
+
+.menu-section h2{
+    color:#8b1e1e;
+    margin-bottom:25px;
+    margin-top:40px;
+    font-size:2rem;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.menu-card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+
+.menu-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.menu-card h3{
+    padding:15px;
+}
+
+.menu-card p{
+    padding:0 15px;
+    color:#666;
+}
+
+.menu-card span{
+    display:block;
+    padding:15px;
+    color:#ff9800;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+/* Hero Section */
+
+
+/* Contact Area */
+
+.contact-hero{
+    margin:30px auto;
+    width:95%;
+    height:350px;
+    background:url("images/pastries.jpg") center/cover;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.contact-overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.contact-overlay h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.contact-overlay p{
+    font-size:20px;
+}
+
+.contact-container{
+    width:85%;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+    gap:50px;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-info h2{
+    margin-bottom:25px;
+    color:#a52a2a;
+}
+
+.info-box{
+    margin-bottom:25px;
+}
+
+.info-box h3{
+    margin-bottom:8px;
+    color:#8b4513;
+}
+
+.contact-form{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#d2691e;
+}
+
+.contact-form button{
+    background:#ffb000;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#e09b00;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#fffaf5;
+    color:#333;
+    line-height:1.6;
+}
+
+
+/* Hero Section */
+.about-hero{
+    margin:30px auto;
+    width:95%;
+    height:350px;
+    background:url("images/pastries.jpg") center/cover;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.about-overlay{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.about-overlay h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.about-overlay p{
+    font-size:20px;
+}
+
+/* About Section */
+.about-section{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    color:#f7a76e;
+    margin-bottom:15px;
+}
+
+.about-content p{
+    margin-bottom:15px;
+}
+
+.about-content ul{
+    list-style:none;
+}
+
+.about-content li{
+    margin-bottom:10px;
+    font-size:1.05rem;
+}
+
+/* Mission Section */
+.mission{
+    text-align:center;
+    background:#f7a76e;
+    color:white;
+    padding:70px 20px;
+}
+
+.mission h2{
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .about-hero h1{
+        font-size:2.2rem;
+    }
+
+    .about-section{
+        flex-direction:column;
+    }
+}
+
+/* Cart */
+.cart-container{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+.cart-container h1{
+    grid-column:1/-1;
+    margin-bottom:10px;
+}
+
+/* Items */
+.cart-items{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.cart-item{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cart-item img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.item-details{
+    flex:1;
+}
+
+.item-details h3{
+    margin-bottom:8px;
+}
+
+.item-details p{
+    color:#777;
+    margin-bottom:10px;
+}
+
+.item-details span{
+    font-weight:bold;
+    color:#8b5e3c;
+}
+
+.quantity{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.quantity button{
+    width:35px;
+    height:35px;
+    border:none;
+    background:#8b5e3c;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.quantity input{
+    width:50px;
+    text-align:center;
+    padding:5px;
+}
+
+.remove-btn{
+    padding:10px 15px;
+    border:none;
+    background:#e63946;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Summary */
+.cart-summary{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    height:fit-content;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cart-summary h2{
+    margin-bottom:20px;
+}
+
+.summary-row{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+}
+
+.total{
+    font-size:20px;
+    font-weight:bold;
+    border-top:1px solid #ddd;
+    padding-top:15px;
+}
+
+.checkout-btn{
+    width:100%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    background:#8b5e3c;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    background:#6f472d;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .cart-container{
+        grid-template-columns:1fr;
+    }
+
+    .cart-item{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .quantity{
+        margin-top:10px;
+    }
+}
